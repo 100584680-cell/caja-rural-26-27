@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa rural 26–30 diciembre 2026</title>
+<meta name="description" content="Comparativa de casas rurales para 8–9 personas, del 26 al 30 de diciembre de 2026.">
+<style>
+:root{
+  --bg:#f6f1e7; --paper:#fffdf8; --ink:#22301f; --muted:#68705f; --line:#ddd3bd;
+  --green:#33512f; --green2:#476b3d; --sand:#e9dfc9; --clay:#a85f38; --gold:#c99a3c;
+  --bad:#9c3d2e; --ok:#2f6b3a; --warn:#8a6414; --radius:18px;
+  --shadow:0 10px 30px rgba(51,63,38,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+a{color:var(--green);text-underline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{padding:52px 0 26px}
+.kicker{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:700;color:var(--clay)}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.05;margin:.25em 0 .35em;font-weight:600}
+.lede{max-width:760px;font-size:1.08rem;color:#3d4a38;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 6px}
+.fact{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.92rem}
+.fact b{color:var(--green)}
+.note{color:var(--muted);font-size:.9rem;max-width:820px}
+.toolbar{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin-top:26px}
+.toolbar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:inline-flex;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;padding:7px 14px;border-radius:999px;cursor:pointer;font:inherit;font-size:.92rem;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--green);color:#fff;font-weight:600}
+select,input[type="search"]{font:inherit;font-size:.92rem;padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink)}
+label.check{display:inline-flex;gap:7px;align-items:center;font-size:.92rem;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 13px;cursor:pointer}
+.count{margin-left:auto;color:var(--muted);font-size:.9rem}
+section{padding:34px 0 8px}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:1.9rem;margin:0 0 6px;font-weight:600}
+.sub{color:var(--muted);margin:0 0 20px;max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;display:flex;flex-direction:column;gap:12px}
+.card.fav{border-color:#b9c6a4;box-shadow:0 12px 34px rgba(51,81,47,.16)}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.badge{font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:4px 9px;background:var(--sand);color:#5c4d26}
+.badge.fav{background:var(--green);color:#fff}
+.badge.new{background:#dce8d2;color:var(--green)}
+.badge.warn{background:#f3e3bd;color:var(--warn)}
+.badge.bad{background:#f0d8d2;color:var(--bad)}
+.card h3{font-family:Georgia,"Times New Roman",serif;font-size:1.45rem;line-height:1.15;margin:0;font-weight:600}
+.place{color:var(--muted);margin-top:-8px}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price .total{font-size:1.9rem;font-weight:800;color:var(--green)}
+.price .pp{color:var(--muted)}
+.verdict{margin:0}
+dl{display:grid;grid-template-columns:118px 1fr;gap:5px 12px;margin:0;font-size:.94rem}
+dt{color:var(--muted);font-weight:600}
+dd{margin:0}
+.good{color:var(--ok);font-weight:600}.warn-t{color:var(--warn);font-weight:600}.bad-t{color:var(--bad);font-weight:600}
+.actions{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;padding-top:6px}
+.btn{display:inline-block;border-radius:999px;padding:10px 16px;font-weight:650;text-decoration:none;border:1px solid var(--green)}
+.btn.primary{background:var(--green);color:#fff}
+.btn.ghost{background:transparent;color:var(--green);cursor:pointer;font:inherit}
+.btn.ghost[aria-pressed="true"]{background:var(--sand)}
+.tablebox{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{border-collapse:collapse;min-width:980px;width:100%;font-size:.92rem}
+th,td{padding:11px 13px;border-bottom:1px solid #eee4cf;text-align:left;vertical-align:top}
+thead th{background:#efe7d3;position:sticky;top:0}
+tbody tr:hover{background:#faf5ea}
+.vote{background:var(--green);color:#f4f1e6;border-radius:24px;padding:30px;margin:38px 0}
+.vote h2{color:#fff}
+.vote p{max-width:760px;color:#dfe7d5}
+.vote .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.vote select{background:#fff}
+.vote button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:11px 18px;background:var(--gold);color:#2b2110;cursor:pointer}
+#voteMsg{white-space:pre-wrap;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:14px;margin-top:16px;display:none}
+footer{padding:34px 0 56px;color:var(--muted);font-size:.9rem}
+.hidden{display:none!important}
+@media (max-width:640px){
+  header{padding-top:34px}.grid{grid-template-columns:1fr}.count{margin-left:0;width:100%}
+  dl{grid-template-columns:104px 1fr}.vote{padding:22px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">Navidad en grupo · Investigación 15 de diciembre de 2026</div>
+    <h1>Casa rural del 26 al 30 de diciembre</h1>
+    <p class="lede">Cuatro noches para 8 personas, posiblemente 9, con 2–3 menores y 2 coches. Buscamos casa grande, bonita y acogedora, con salón amplio para estar y cenar todos, cerca de un pueblo con servicios y sin prohibición estricta de ruido por la noche.</p>
+    <div class="facts">
+      <span class="fact"><b>Fechas</b> 26–30 dic 2026 · 4 noches</span>
+      <span class="fact"><b>Presupuesto</b> unos 1.000 € · máximo orientativo 1.150 €</span>
+      <span class="fact"><b>Zonas</b> Castilla y León · Cantabria · sur de Asturias</span>
+      <span class="fact"><b>Sin reservar</b> precios comprobados el 15 dic</span>
+    </div>
+    <p class="note">Los precios son totales para las 4 noches según cada plataforma el 14–15 de diciembre y pueden cambiar. «Precio verificado» significa total mostrado para esas fechas y grupo. «Tarifa» significa precio publicado calculado para las fechas, pero disponibilidad sin confirmar hasta contactar. Ninguna casa está reservada.</p>
+  </div>
+</header>
+
+<div class="toolbar" aria-label="Filtros">
+  <div class="wrap">
+    <div class="seg" role="group" aria-label="Número de personas">
+      <button type="button" id="p8" aria-pressed="false">Somos 8</button>
+      <button type="button" id="p9" aria-pressed="true">Somos 9</button>
+    </div>
+    <select id="sort" aria-label="Ordenar">
+      <option value="rank">Orden recomendado</option>
+      <option value="priceAsc">Precio: de menor a mayor</option>
+      <option value="priceDesc">Precio: de mayor a menor</option>
+      <option value="baths">Más baños</option>
+    </select>
+    <label class="check"><input type="checkbox" id="onlyVerified"> Solo precio verificado</label>
+    <label class="check"><input type="checkbox" id="onlyQuietOk"> Sin silencio estricto</label>
+    <label class="check"><input type="checkbox" id="onlyFav"> Solo favoritas</label>
+    <span class="count" id="count"></span>
+  </div>
+</div>
+
+<main class="wrap">
+<section id="casas">
+  <h2>Las casas</h2>
+  <p class="sub">Primero las cuatro favoritas de la primera búsqueda y después las mejores casas nuevas de las dos rondas siguientes. En cada tarjeta va lo bueno, lo justo y lo que habría que confirmar antes de reservar.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="comparativa">
+  <h2>Comparativa rápida</h2>
+  <p class="sub">La misma información en tabla, para votar con la cabeza fría. El precio por persona cambia con el selector de arriba.</p>
+  <div class="tablebox"><table>
+    <thead><tr><th>Casa</th><th>Total</th><th>Por persona</th><th>Salón y mesa</th><th>Dorm. / camas / baños</th><th>Pueblo</th><th>Ruido</th><th>Cancelación</th></tr></thead>
+    <tbody id="tbody"></tbody>
+  </table></div>
+</section>
+
+<section id="otras">
+  <h2>Otras casas miradas</h2>
+  <p class="sub">También se revisaron estas. No entran en las tarjetas principales porque tienen alguna pega más seria, pero quedan aquí por si al grupo le encaja alguna.</p>
+  <div class="tablebox"><table>
+    <thead><tr><th>Casa</th><th>Total</th><th>Lo bueno</th><th>La pega</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://www.tuscasasrurales.com/la-tejera-de-esles-f17839.htm">La Tejera de Esles</a><br>Esles, Cantabria</td><td>720 € tarifa</td><td>Comedor con mesa grande y bancos para 8–10, chimenea, aparcamiento.</td><td>Calendario sin actualizar desde hace más de 3 meses, wifi no consta, 2 baños.</td></tr>
+      <tr><td><a href="https://www.escapadarural.com/casa-rural/leon/cinco-leyendas?dateIn=26-12-2026&amp;dateOut=30-12-2026&amp;capacity=9">Cinco Leyendas</a><br>Liegos, León</td><td>920 €</td><td>Casa de piedra bonita, salón-buhardilla en tres ambientes, mesa grande.</td><td>Pueblo muy pequeño y apartado, 2 baños, wifi y aparcamiento sin confirmar.</td></tr>
+      <tr><td><a href="https://www.airbnb.es/rooms/5680153?check_in=2026-12-26&amp;check_out=2026-12-30&amp;adults=6&amp;children=3">Cabaña del Abuelo de Selaya</a><br>Selaya, Cantabria</td><td>995 € · 9<br>955 € · 8</td><td>Mesa con bancos para 8–9, salón con chimenea, wifi, Selaya a unos 2 km.</td><td>Solo 5 camas contadas con sofás cama y calefacción solo de chimenea confirmada.</td></tr>
+      <tr><td><a href="https://www.tuscasasrurales.com/la-cabana-de-mozoncillo-f18655.htm">La Cabaña de Mozoncillo</a><br>Mozoncillo de Juarros, Burgos</td><td>1.020 € tarifa</td><td>Salón amplio, internet, reseñas 10/10 con 23 opiniones.</td><td>Disponibilidad sin confirmar, pueblo muy pequeño, «no fiestones».</td></tr>
+      <tr><td><a href="https://www.clubrural.com/d/68762378?checkin=2026-12-26&amp;checkout=2026-12-30&amp;adults=6&amp;children=3">La Zarzosa</a><br>La Serrada, Ávila</td><td>981 € verificado</td><td>5 dormitorios y 5 baños, 190 m², reserva inmediata en Clubrural.</td><td>Mesa de 6 y sofá de 3–4, justo para 9; no eventos/fiestas; wifi no consta.</td></tr>
+      <tr><td><a href="https://www.airbnb.es/rooms/3993821?check_in=2026-12-26&amp;check_out=2026-12-30&amp;adults=6&amp;children=3">El Encinar</a><br>Tarilonte de la Peña, Palencia</td><td>960 € Airbnb<br>1.129 € Clubrural</td><td>Salón con chimenea, mesa con bancos para 9, wifi.</td><td>Precios y datos distintos entre webs, aldea sin servicios, no fiestas y silencio rogado 23:30–9:00 en Airbnb.</td></tr>
+      <tr><td><a href="https://www.airbnb.es/rooms/878850284511505027?check_in=2026-12-26&amp;check_out=2026-12-30&amp;adults=6&amp;children=3">Las Pozas 7811</a><br>Castillo, Arnuero, Cantabria</td><td>884 €</td><td>Salón-comedor muy amplio, 7 camas, garaje para 2 coches según reseña.</td><td>Reseñas 4,22/5 con quejas de deterioro; wifi y calefacción sin confirmar.</td></tr>
+      <tr><td><a href="https://www.booking.com/hotel/es/chalet-rural-de-uso-turistico-vut-av187-para-10-personas.es.html?checkin=2026-12-26&amp;checkout=2026-12-30&amp;group_adults=9&amp;no_rooms=1&amp;group_children=0">La Huerta</a><br>Poyales del Hoyo, Ávila</td><td>1.017 € Genius<br>1.130 € sin Genius</td><td>Sala de juegos con billar y futbolín, wifi muy bien valorado.</td><td>Precio bueno solo con Genius y no reembolsable; mesa para 9 y aparcamiento sin verificar; no fiestas.</td></tr>
+      <tr><td><a href="https://www.tuscasasrurales.com/casa-rioloseros-alojamiento-rural-f10456.htm">Casa Rioloseros</a><br>Villacorta, León</td><td>945 € tarifa</td><td>5 dormitorios, 10 camas, 5 baños, salón amplio y wifi.</td><td>Disponibilidad incierta, calendario poco actualizado, pueblo muy pequeño.</td></tr>
+      <tr><td><a href="https://www.airbnb.es/rooms/17755516?check_in=2026-12-26&amp;check_out=2026-12-30&amp;adults=6&amp;children=3">Las CARAS de las casas</a><br>Alar del Rey, Palencia</td><td>882 €</td><td>Salón-comedor amplio, 4 baños, cancelación gratuita antes del 25 dic.</td><td>Wifi, calefacción y aparcamiento sin confirmar; mesa de 6 visible.</td></tr>
+      <tr><td><a href="https://www.airbnb.es/rooms/5968865?check_in=2026-12-26&amp;check_out=2026-12-30&amp;adults=6&amp;children=3">Santa Maria de Riaza</a><br>Ayllón, Segovia</td><td>992 €</td><td>Tres sofás y mesa para unos diez, reseñas 4,92/5 con 60 opiniones.</td><td>Silencio 23:00–8:00, no fiestas y novena plaza sin aclarar.</td></tr>
+      <tr><td><a href="https://www.airbnb.es/rooms/2687951?check_in=2026-12-26&amp;check_out=2026-12-30&amp;adults=6&amp;children=3">Casa solariega del siglo XIX</a><br>Villalar de los Comuneros, Valladolid</td><td>1.110 €</td><td>6 dormitorios, 10 camas, 4 baños y salón amplio.</td><td>Fotos antiguas, wifi y mesa de 9 sin confirmar.</td></tr>
+      <tr><td><a href="https://www.booking.com/hotel/es/apartamento-playa-marzan-miengo.es.html?checkin=2026-12-26&amp;checkout=2026-12-30&amp;group_adults=9&amp;no_rooms=1&amp;group_children=0">Dúplex de Cuchía</a><br>Miengo, Cantabria</td><td>854 € no reemb.<br>914 € reemb.</td><td>Salón amplio con sofá en L y wifi nota 10.</td><td>Mesa de 6, silencio 23:00–7:00, no fiestas, salida 10:00.</td></tr>
+      <tr><td><a href="https://www.escapadarural.com/casa-rural/valladolid/casa-rural-la-herreria?dateIn=26-12-2026&amp;dateOut=30-12-2026&amp;capacity=9">La Herrería</a><br>Canalejas de Peñafiel, Valladolid</td><td>1.100 €</td><td>Mesa 8–10, varios sofás, entrada 12:00 y salida 17:00.</td><td>Precio alto y reseñas irregulares de limpieza.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Cobertura de la búsqueda: se revisaron Booking, Airbnb, Vrbo, EscapadaRural, CasasRurales.net, Clubrural y TusCasasRurales, entre otros. En el suroeste y centro-sur de Asturias sigue sin aparecer casa única en presupuesto; en Cabrales sí. En Valladolid, Soria capital y Zamora no apareció casa entera nueva que cumpliera capacidad, salón y precio a la vez.</p>
+</section>
+
+<div class="vote" id="votar">
+  <h2>A votar</h2>
+  <p>Elige tu favorita y genera el mensaje para pegarlo en el grupo. La idea es decidir antes del viernes 18: son fechas de Navidad, la disponibilidad puede volar y la cancelación gratuita de Gredos vence el 19 de diciembre.</p>
+  <div class="row">
+    <select id="voteSelect" aria-label="Tu casa favorita"></select>
+    <button type="button" id="makeVote">Generar mensaje</button>
+    <button type="button" id="copyVote">Copiar</button>
+  </div>
+  <div id="voteMsg" aria-live="polite"></div>
+</div>
+
+<section id="preguntas">
+  <h2>Antes de reservar, confirmar</h2>
+  <p class="sub">Sea cual sea la elegida, estas preguntas evitan sorpresas:</p>
+  <div class="tablebox"><table>
+    <tbody>
+      <tr><td><b>Precio cerrado</b></td><td>Total para 8 y para 9, con 2–3 menores, incluyendo limpieza, sábanas, toallas, calefacción, leña, cargos extra y fianza.</td></tr>
+      <tr><td><b>Aparcamiento</b></td><td>Dónde aparcan exactamente 2 coches y si hay sitio garantizado en Navidad.</td></tr>
+      <tr><td><b>Salón y mesa</b></td><td>Si caben 9 sentados en sofás y 9 a la mesa, con sillas suficientes.</td></tr>
+      <tr><td><b>Camas</b></td><td>Reparto exacto y si hay supletoria o sofá cama para el noveno.</td></tr>
+      <tr><td><b>Ruido</b></td><td>Normas reales por la noche estando en grupo en salón, patio o bodega.</td></tr>
+      <tr><td><b>Calor y wifi</b></td><td>Calefacción en todas las habitaciones, leña incluida y wifi/cobertura real.</td></tr>
+      <tr><td><b>Horarios</b></td><td>Entrada y salida exactas, y si se puede salir más tarde el 30.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Investigación hecha el 14–15 de diciembre de 2026 para el 26–30 de diciembre de 2026. Precios y disponibilidad pueden cambiar. Sin reserva hecha ni propietarios contactados. Las fotos y la reserva, en el enlace de cada casa.</div>
+</footer>
+
+<script>
+const houses=[
+ {rank:1,fav:true,verified:true,quietOk:true,name:"El Corazón de la Villa",place:"Saldaña, Palencia",price8:1051,price9:1051,tag:"La más completa",verdict:"Casa grande reformada en pleno centro, con salón y mesa para 8–10, baño por habitación y servicios a pie. La favorita de la primera búsqueda.",salon:"Amplio, sofás 8–10 y patio privado",rooms:"5 dorm. · 10 camas individuales + 2 plegables · 5 baños + aseo",town:"Pleno centro: supermercados, bares y farmacia a pie",wifi:"Wifi muy bien valorado · suelo radiante",parking:"Calle cercana, fácil según reseñas; 2 coches por confirmar",noise:"Sin normas publicadas; patio en plaza céntrica",cancel:"No reembolsable en Vrbo; fianza 200 €",reviews:"9,8/10 en Booking · 10/10 en Vrbo",link:"https://www.vrbo.com/es-es/p11326271?chkin=2026-12-26&checkout=2026-12-30&adults=9",source:"Ver en Vrbo"},
+ {rank:2,fav:true,verified:true,quietOk:true,name:"El Corralón de La Atalaya",place:"La Atalaya, comarca de Ciudad Rodrigo, Salamanca",price8:800,price9:800,tag:"La mejor para grupo en casa",verdict:"El salón-comedor más grande de todas, con mesa para 12 y karaoke. Muy barata para lo que ofrece; el pueblo es el pero.",salon:"Muy grande, mesa para 12, karaoke y chimenea",rooms:"6 dorm. · 12 camas · 6 baños",town:"Pueblo de 145 hab. sin tienda ni bar localizados; Ciudad Rodrigo a unos 20 km",wifi:"Wifi sí · cobertura móvil mala según reseña",parking:"Cochera para varios coches",noise:"Sin prohibición publicada; reseñas de grupos grandes",cancel:"Anticipo 25 % sin devolución",reviews:"5/5 · 46 opiniones recientes",link:"https://www.escapadarural.com/casa-rural/salamanca/el-corralon-de-la-atalaya?dateIn=26-12-2026&dateOut=30-12-2026&capacity=9",source:"Ver en EscapadaRural"},
+ {rank:3,fav:true,verified:true,quietOk:true,name:"Los Tejados",place:"Valdesangil, junto a Béjar, Salamanca",price8:960,price9:960,tag:"La equilibrada",verdict:"Salón de piedra suficiente para 9, wifi de fibra, Béjar con servicios a 3 km y los mejores horarios: entrada 12:00 y salida 17:00.",salon:"Piedra, dos sofás de 3 plazas y cocina-comedor con mesa larga",rooms:"5 dorm. · 8 camas · 3 baños",town:"Béjar a 3 km con servicios; café-bar en el pueblo",wifi:"Wifi de fibra · chimenea, leña por confirmar",parking:"Aparcamiento y patio; plazas exactas por confirmar",noise:"Sin normas publicadas",cancel:"Devolución parcial hasta el 19 dic",reviews:"5/5 pero solo 3 opiniones; queja de colchones",link:"https://www.escapadarural.com/casa-rural/salamanca/los-tejados?dateIn=26-12-2026&dateOut=30-12-2026&capacity=9",source:"Ver en EscapadaRural"},
+ {rank:4,fav:true,verified:true,quietOk:true,name:"La Puente 10 de Gredos",place:"Hoyos del Espino, Ávila",price8:1113,price9:1113,tag:"La más bonita",verdict:"Casa de piedra con salón y chimenea, baño por habitación y cancelación gratuita hasta el 19 de diciembre. La más cara de las favoritas.",salon:"Amplio y acogedor, chimenea de piedra",rooms:"5 dorm. · 8 camas · 5 baños; el noveno comparte doble",town:"Restaurantes a 400–600 m; supermercado a 5 km según Booking",wifi:"Wifi gratis · leña por confirmar",parking:"Gratis en la calle; 2 coches por confirmar",noise:"Sin normas publicadas",cancel:"Gratuita hasta el 19 dic; pago el 17 dic",reviews:"9,5/10 · 27 comentarios",link:"https://www.booking.com/hotel/es/la-puente-10-de-gredos.es.html?checkin=2026-12-26&checkout=2026-12-30&group_adults=9&no_rooms=1&group_children=0",source:"Ver en Booking"},
+ {rank:5,fav:false,verified:true,quietOk:true,name:"Casa Blasa",place:"Utrilla, Soria",price8:960,price9:1080,tag:"Nueva · salón enorme",verdict:"Salón-comedor de piedra muy amplio con mesa larga para 9 y más, 8 dormitorios y 6 baños. Pueblo pequeño y cancelación dura.",salon:"Muy amplio, mesa larga 9+, chimenea y sofás",rooms:"8 dorm. · 11 camas · 6 baños · capacidad 16",town:"Pueblo pequeño, servicios sin confirmar; llevar compra",wifi:"Wifi y calefacción; leña por confirmar",parking:"Aparcamiento en la ficha",noise:"Sin prohibición expresa localizada",cancel:"Sin devolución tras el 15 dic · fianza 100 €",reviews:"Unas 200 opiniones, valoración alta",link:"https://www.escapadarural.com/casa-rural/soria/casa-blasa?dateIn=26-12-2026&dateOut=30-12-2026&capacity=9",source:"Ver en EscapadaRural"},
+ {rank:6,fav:false,verified:true,quietOk:true,name:"El Colladín",place:"Tielve, Cabrales, Asturias",price8:669,price9:669,tag:"Nueva · la más barata",verdict:"La sorpresa de Asturias: 669 €, 5 dormitorios y 5 baños, salón-comedor amplio con chimenea y reseñas excelentes. Aldea muy pequeña y wifi sin confirmar.",salon:"Amplio, dos sofás y mesa larga de 8 sillas visibles",rooms:"5 dorm. · camas exactas por confirmar · 5 baños",town:"Aldea pequeña; servicios en Arenas de Cabrales/Sotres",wifi:"Wifi no consta · calefacción central y chimenea",parking:"Aparcamiento listado; 2 coches viable",noise:"Sin mención a fiestas, ruido ni silencio",cancel:"Parcial antes del 19 dic; después sin reembolso",reviews:"9,8/10 · 40 reseñas",link:"https://www.vrbo.com/es-es/p10023768?chkin=2026-12-26&chkout=2026-12-30&adults=9",source:"Ver en Vrbo"},
+ {rank:7,fav:false,verified:true,quietOk:true,name:"El mirador de Álvaro I",place:"Villalvilla de Montejo, Segovia",price8:700,price9:700,tag:"Nueva · precio mínimo",verdict:"700 € con salón amplio, chimenea, cocina muy equipada y 4 baños. Capacidad exacta para 9 y reparto de camas por confirmar.",salon:"Amplio con sofás grandes, chimenea y comedor integrado",rooms:"Capacidad exacta 9 · camas de la casa I por confirmar · 4 baños",town:"Sin tiendas; comprar en Boceguillas",wifi:"Internet/wifi y calefacción",parking:"Zona de aparcamiento, jardín y barbacoa",noise:"Sin prohibición expresa localizada",cancel:"Por confirmar · fianza 150 €",reviews:"Unas 40 opiniones del conjunto I+II",link:"https://www.escapadarural.com/casa-rural/segovia/el-mirador-de-alvaro-i-y-ii?dateIn=26-12-2026&dateOut=30-12-2026&capacity=9",source:"Ver en EscapadaRural"},
+ {rank:8,fav:false,verified:true,quietOk:true,name:"La Casa del Venancio",place:"Caleruega, Burgos",price8:800,price9:800,tag:"Nueva · buhardilla de juegos",verdict:"Casa de piedra con salón-biblioteca, comedor y buhardilla amplia para estar por la noche. Solo 4 dormitorios y wifi sin confirmar.",salon:"Salón-biblioteca con chimenea, mesa de 8 sillas y buhardilla de estar",rooms:"4 dorm. · 10 camas · 3 baños · capacidad 14",town:"Servicios sin confirmar en la ficha",wifi:"Wifi no figura · calefacción y chimenea",parking:"Aparcamiento en la ficha",noise:"Sin prohibición expresa localizada",cancel:"Anticipo 25 %; cancelación por confirmar",reviews:"Unas 25 opiniones",link:"https://www.escapadarural.com/casa-rural/burgos/la-casa-del-venancio?dateIn=26-12-2026&dateOut=30-12-2026&capacity=9",source:"Ver en EscapadaRural"},
+ {rank:9,fav:false,verified:true,quietOk:false,name:"Los Moranegos",place:"Cuevas del Valle, Ávila",price8:1001,price9:1001,tag:"Nueva · 5 baños",verdict:"Comedor separado con mesa larga para 8–10, 5 dormitorios y 5 baños, plaza y bares a 3 minutos. Salón de estar sin verificar y cláusula de no fiestas.",salon:"Comedor mesa 8–10; salón con sofás sin verificar",rooms:"5 dorm. · 8 camas · 5 baños · 180 m²",town:"Plaza central y bares a 3 min andando",wifi:"Wifi gratis nota 10 · calefacción por confirmar",parking:"Aparcar muy cerca según reseña",noise:"No fiestas/eventos en Booking",cancel:"1.001 € no reembolsable · 1.082 € reembolsable hasta 22 dic",reviews:"8,3/10 · categorías 9,3–9,5",link:"https://www.booking.com/hotel/es/los-moranegos.es.html?checkin=2026-12-26&checkout=2026-12-30&group_adults=9&no_rooms=1&group_children=0",source:"Ver en Booking"},
+ {rank:10,fav:false,verified:true,quietOk:false,name:"El Taller",place:"San Bartolomé de Tormes, Ávila",price8:960,price9:960,tag:"Nueva · mejor mesa",verdict:"Salón amplio con chimenea y mesa redonda grande para 8–10, cancelación gratuita hasta el 21. Wifi sin confirmar y silencio 23:00–8:00.",salon:"Amplio con chimenea, sofás y mesa redonda 8–10",rooms:"4 dorm. · 7 camas · 3 baños · 9 plazas",town:"Pueblo pequeño, servicios sin confirmar",wifi:"Wifi no consta · chimenea con leña según reseña",parking:"Parking gratis; 2 coches por confirmar",noise:"Silencio 23:00–8:00 y no fiestas",cancel:"Gratuita hasta el 21 dic; pago el 19 dic",reviews:"9,0/10 · 44 reseñas",link:"https://www.booking.com/hotel/es/el-taller.es.html?checkin=2026-12-26&checkout=2026-12-30&group_adults=9&no_rooms=1&group_children=0",source:"Ver en Booking"},
+ {rank:11,fav:false,verified:false,quietOk:true,name:"Madreselva",place:"Navelgas, Tineo, Asturias",price8:800,price9:800,tag:"Nueva · tarifa, disponibilidad por confirmar",verdict:"Salón amplio con sofá en L y chimenea, internet y pueblo con farmacia y gasolinera. Precio de tarifa publicada, solo 2 baños y mesa de 9 sin verificar.",salon:"Amplio, sofá en L grande y chimenea; mesa 9 sin verificar",rooms:"4 dorm. · 6 camas + supletoria · 2 baños",town:"Farmacia, gasolinera y consultorio según guía local",wifi:"Internet sí · calefacción y chimenea",parking:"Aparcamiento sí",noise:"Sin norma de ruido en la ficha",cancel:"Sin fianza ni anticipo según ficha; cancelación sin detallar",reviews:"9,2/10 · 5 reseñas",link:"https://www.tuscasasrurales.com/madreselva-f9048.htm",source:"Ver en TusCasasRurales"},
+ {rank:12,fav:false,verified:false,quietOk:true,name:"La Casa del Manzano",place:"Peguerinos, Ávila",price8:850,price9:850,tag:"Nueva · tarifa, disponibilidad por confirmar",verdict:"Salón de piedra amplio y bonito, internet, chimenea y pueblo con tienda, panadería y farmacia. Sofá corto para 9 y disponibilidad por confirmar.",salon:"Piedra amplio con estufa; sofá de 3–4 plazas",rooms:"5 dorm. · 7 camas · 3 baños · capacidad 9–10",town:"Tienda-bar, supermercado pequeño, panadería y farmacia",wifi:"Internet sí · calefacción y estufa de leña",parking:"Aparcamiento sí",noise:"Sin norma de ruido en la ficha",cancel:"No consta en lo revisado",reviews:"9,8/10 · 8 reseñas",link:"https://www.tuscasasrurales.com/la-casa-del-manzano-f18177.htm",source:"Ver en TusCasasRurales"} ,
+ {rank:13,fav:false,verified:true,quietOk:true,name:"La Frailona",place:"Bernardos, Segovia",price8:920,price9:920,tag:"Nueva ronda 2 · salón verificado",verdict:"Comedor con mesa para 10–12 y salón amplio con chimenea y varios sofás, verificable para 9. Wifi y aparcamiento sin confirmar y pocas reseñas.",salon:"Amplio con chimenea y varios sofás; mesa 10–12",rooms:"6 dorm. · 12 camas · 5 baños · capacidad 14",town:"En el pueblo; servicios sin confirmar",wifi:"Wifi no consta · calefacción y chimenea, leña no incluida",parking:"Aparcamiento no consta",noise:"Sin prohibición expresa localizada; ruido por confirmar",cancel:"Anticipo 30 %; sin devolución desde el 15 dic",reviews:"Solo 3 opiniones",link:"https://www.escapadarural.com/casa-rural/segovia/la-frailona?dateIn=26-12-2026&dateOut=30-12-2026&capacity=9",source:"Ver en EscapadaRural"},
+ {rank:14,fav:false,verified:true,quietOk:true,name:"La Botica del Lobo",place:"Villardeciervos, Zamora",price8:910,price9:910,tag:"Nueva ronda 2 · salón de 70 m²",verdict:"Salón de piedra de 70 m² muy bonito con sofás para el grupo e internet. La mesa visible es de unas 6 plazas y solo hay una opinión.",salon:"Piedra, 70 m², sofás para el grupo; mesa visible de 6",rooms:"6 dorm. · 9 camas · 3 baños · capacidad 12",town:"En el pueblo; servicios sin confirmar",wifi:"Internet sí · calefacción y chimenea",parking:"Aparcamiento no consta",noise:"Sin prohibición expresa localizada; ruido por confirmar",cancel:"Anticipo 25 %; sin devolución desde el 15 dic",reviews:"Solo 1 opinión",link:"https://www.escapadarural.com/casa-rural/zamora/la-botica-del-lobo-2?dateIn=26-12-2026&dateOut=30-12-2026&capacity=9",source:"Ver en EscapadaRural"},
+ {rank:15,fav:false,verified:true,quietOk:true,name:"La Casita del Reloj",place:"Peñafiel, Valladolid",price8:813,price9:813,tag:"Nueva ronda 2 · centro de Peñafiel",verdict:"200 m² en el centro de Peñafiel, mesa larga con bancos para unas 10 personas y wifi. Zona de sofás y camas exactas sin verificar.",salon:"Diáfano, mesa larga con bancos para 10; sofás sin verificar",rooms:"5 dorm. · camas exactas por confirmar · 3 baños · 200 m²",town:"Centro de Peñafiel, pueblo con servicios",wifi:"Wifi y calefacción; chimenea no consta",parking:"Aparcamiento en la ficha; plazas por confirmar",noise:"Sin prohibición expresa localizada; ruido por confirmar",cancel:"Fianza y cancelación no constan",reviews:"Reseñas positivas de espacio y ubicación",link:"https://www.casasrurales.net/d/70824626?checkin=2026-12-26&checkout=2026-12-30&adults=6&children=3",source:"Ver en CasasRurales.net"},
+ {rank:16,fav:false,verified:true,quietOk:true,name:"Las Canalejas",place:"Sotoserrano, Salamanca",price8:704,price9:704,tag:"Nueva ronda 2 · Sierra de Francia",verdict:"704 € en la Sierra de Francia, mesa larga, salón con chimenea y segundo salón en buhardilla. Sin wifi en la ficha y entrada desde las 18:00.",salon:"Mesa larga, chimenea y buhardilla; sofás justos en un espacio",rooms:"4 dorm. · 8 camas · 3 baños · capacidad 9",town:"En el pueblo; servicios sin confirmar",wifi:"Sin wifi en ficha · calefacción y chimenea",parking:"Aparcamiento propio",noise:"Sin prohibición expresa localizada; ruido por confirmar",cancel:"Anticipo 30 % no reembolsable; sin fianza",reviews:"20 opiniones",link:"https://www.escapadarural.com/casa-rural/salamanca/casa-rural-lascanalejas?dateIn=26-12-2026&dateOut=30-12-2026&capacity=9",source:"Ver en EscapadaRural"},
+ {rank:17,fav:false,verified:false,quietOk:true,name:"La Casa de La Pradera",place:"Selaya, Cantabria",price8:1000,price9:1000,tag:"Nueva ronda 2 · tarifa, disponibilidad por confirmar",verdict:"Salón-comedor amplio con mesa tipo banco para 9–10, otro salón, 8 dormitorios y Selaya con servicios. Wifi sin confirmar y cancelación sin reembolso.",salon:"Amplio, mesa banco 9–10, chimenea y segundo salón",rooms:"8 dorm. · 8 camas · 4 baños · capacidad 11–12",town:"Selaya, pueblo con servicios",wifi:"Wifi no consta · calefacción y chimenea",parking:"Privado; plazas por confirmar",noise:"Sin prohibición estricta localizada",cancel:"Sin reembolsos; sin fianza indicada",reviews:"10/10 · 2 opiniones",link:"https://www.tuscasasrurales.com/vivienda-rural-la-casa-de-la-pradera-f22609.htm",source:"Ver en TusCasasRurales"},
+ {rank:18,fav:false,verified:false,quietOk:true,name:"Los Nómadas de Atapuerca",place:"Atapuerca, Burgos",price8:948,price9:948,tag:"Nueva ronda 2 · tarifa, disponibilidad por confirmar",verdict:"Espacio abierto salón-cocina-comedor con mesa larga de unas 10 sillas, sofá en L y wifi. Aparcamiento sin confirmar y solo 4 dormitorios.",salon:"Abierto, mesa larga ~10 sillas y sofá en L",rooms:"4 dorm. · 8 camas · 3 baños · capacidad 9–10",town:"Atapuerca con servicios básicos; Burgos cerca en coche",wifi:"Wifi sí · chimenea; calefacción por confirmar",parking:"Aparcamiento no consta",noise:"Sin prohibición estricta localizada",cancel:"Sin reembolsos · fianza 150 €",reviews:"Sin nota en la ficha revisada",link:"https://www.tuscasasrurales.com/los-nomadas-de-atapuerca-f21136.htm",source:"Ver en TusCasasRurales"}
+
+];
+let people=9;
+const eur=n=>n.toLocaleString("es-ES")+" €";
+const grid=document.getElementById("grid"), tbody=document.getElementById("tbody"), count=document.getElementById("count");
+function baths(h){const m=h.rooms.match(/(\d+)\s*baños/);return m?+m[1]:0}
+function visible(){
+  let list=houses.filter(h=>
+    (!document.getElementById("onlyVerified").checked||h.verified)&&
+    (!document.getElementById("onlyQuietOk").checked||h.quietOk)&&
+    (!document.getElementById("onlyFav").checked||h.fav));
+  const s=document.getElementById("sort").value;
+  if(s==="priceAsc")list.sort((a,b)=>(people===8?a.price8:a.price9)-(people===8?b.price8:b.price9));
+  else if(s==="priceDesc")list.sort((a,b)=>(people===8?b.price8:b.price9)-(people===8?a.price8:a.price9));
+  else if(s==="baths")list.sort((a,b)=>baths(b)-baths(a)||a.rank-b.rank);
+  else list.sort((a,b)=>a.rank-b.rank);
+  return list;
+}
+function render(){
+  const list=visible();
+  count.textContent=list.length+" casas · precio por persona si sois "+people;
+  grid.innerHTML=list.map(h=>{
+    const total=people===8?h.price8:h.price9;
+    return `<article class="card${h.fav?" fav":""}">
+      <div class="badges">
+        <span class="badge ${h.fav?"fav":"new"}">${h.fav?"Favorita":"Nueva"}</span>
+        <span class="badge">${h.tag}</span>
+        <span class="badge ${h.verified?"":"warn"}">${h.verified?"Precio verificado":"Tarifa sin confirmar"}</span>
+        ${h.quietOk?"":'<span class="badge bad">Ruido limitado</span>'}
+      </div>
+      <h3>${h.name}</h3><div class="place">${h.place}</div>
+      <div class="price"><span class="total">${eur(total)}</span><span class="pp">${eur(Math.round(total/people))} por persona · 4 noches</span></div>
+      <p class="verdict">${h.verdict}</p>
+      <dl>
+        <dt>Salón</dt><dd>${h.salon}</dd>
+        <dt>Camas</dt><dd>${h.rooms}</dd>
+        <dt>Pueblo</dt><dd>${h.town}</dd>
+        <dt>Wifi/calor</dt><dd>${h.wifi}</dd>
+        <dt>Coches</dt><dd>${h.parking}</dd>
+        <dt>Ruido</dt><dd>${h.noise}</dd>
+        <dt>Cancelación</dt><dd>${h.cancel}</dd>
+        <dt>Reseñas</dt><dd>${h.reviews}</dd>
+      </dl>
+      <div class="actions">
+        <a class="btn primary" href="${h.link}" target="_blank" rel="noopener">${h.source}</a>
+        <button class="btn ghost voteBtn" type="button" data-name="${h.name}">Votar esta</button>
+      </div>
+    </article>`;
+  }).join("")||'<p>No queda ninguna casa con esos filtros.</p>';
+  tbody.innerHTML=list.map(h=>{
+    const total=people===8?h.price8:h.price9;
+    return `<tr><td><b>${h.name}</b><br>${h.place}</td><td>${eur(total)}${h.verified?"":"<br><small>tarifa</small>"}</td><td>${eur(Math.round(total/people))}</td><td>${h.salon}</td><td>${h.rooms}</td><td>${h.town}</td><td>${h.noise}</td><td>${h.cancel}</td></tr>`;
+  }).join("");
+  document.querySelectorAll(".voteBtn").forEach(b=>b.addEventListener("click",()=>{
+    document.getElementById("voteSelect").value=b.dataset.name;
+    makeVote();
+    document.getElementById("votar").scrollIntoView({behavior:"smooth"});
+  }));
+}
+function setPeople(n){
+  people=n;
+  document.getElementById("p8").setAttribute("aria-pressed",n===8);
+  document.getElementById("p9").setAttribute("aria-pressed",n===9);
+  render();
+}
+document.getElementById("p8").addEventListener("click",()=>setPeople(8));
+document.getElementById("p9").addEventListener("click",()=>setPeople(9));
+["sort","onlyVerified","onlyQuietOk","onlyFav"].forEach(id=>document.getElementById(id).addEventListener("change",render));
+const voteSelect=document.getElementById("voteSelect");
+voteSelect.innerHTML=houses.map(h=>`<option value="${h.name}">${h.name} — ${h.place}</option>`).join("");
+function makeVote(){
+  const h=houses.find(x=>x.name===voteSelect.value)||houses[0];
+  const total=people===8?h.price8:h.price9;
+  const msg=`Mi voto para la casa rural del 26 al 30 de diciembre: ${h.name} (${h.place}), ${eur(total)} en total, ${eur(Math.round(total/people))} por persona si somos ${people}. ${h.verdict}\n${h.link}`;
+  const box=document.getElementById("voteMsg");
+  box.textContent=msg; box.style.display="block";
+  return msg;
+}
+document.getElementById("makeVote").addEventListener("click",makeVote);
+document.getElementById("copyVote").addEventListener("click",async()=>{
+  const msg=makeVote();
+  try{await navigator.clipboard.writeText(msg);document.getElementById("copyVote").textContent="Copiado";}
+  catch(e){document.getElementById("copyVote").textContent="Copia el texto de abajo";}
+  setTimeout(()=>document.getElementById("copyVote").textContent="Copiar",2200);
+});
+render();
+</script>
+</body>
+</html>
