@@ -101,8 +101,9 @@ footer{padding:34px 0 56px;color:var(--muted);font-size:.9rem}
 <div class="toolbar" aria-label="Filtros">
   <div class="wrap">
     <div class="seg" role="group" aria-label="Número de personas">
+      <button type="button" id="p7" aria-pressed="true">Somos 7</button>
       <button type="button" id="p8" aria-pressed="false">Somos 8</button>
-      <button type="button" id="p9" aria-pressed="true">Somos 9</button>
+      <button type="button" id="p9" aria-pressed="false">Somos 9</button>
     </div>
     <select id="sort" aria-label="Ordenar">
       <option value="rank">Orden recomendado</option>
@@ -154,7 +155,7 @@ footer{padding:34px 0 56px;color:var(--muted);font-size:.9rem}
 <main class="wrap">
 <section id="casas">
   <h2>Las casas</h2>
-  <p class="sub">Primero las cuatro favoritas y después las casas nuevas de las rondas siguientes, incluidas una tercera búsqueda provincia por provincia, una ampliación específica de Cantabria y una ronda fuera de plataformas por Google Maps, webs propias y turismo oficial el 16 de diciembre. Usa los filtros para acotar por salón, provincia, precio, baños, wifi o tiempo en coche desde Cuéllar. La nota de salón (1-5) valora sofás para 8-9, espacio libre para jugar, tele visible y ambiente acogedor según las fotos de cada ficha; ninguna casa llega a 5 porque en ninguna se confirman a la vez sofás para todos, espacio y tele buena. En cada tarjeta va lo bueno, lo justo y lo que habría que confirmar antes de reservar.</p>
+  <p class="sub">Primero las cuatro favoritas y después las casas nuevas de las rondas siguientes, incluidas una tercera búsqueda provincia por provincia, una ampliación específica de Cantabria y una ronda fuera de plataformas por Google Maps, webs propias y turismo oficial el 16 de diciembre. Usa los filtros para acotar por salón, provincia, precio, baños, wifi o tiempo en coche desde Cuéllar. La nota de salón (1-5) valora sofás para 8-9, espacio libre para jugar, tele visible y ambiente acogedor según las fotos de cada ficha; con 7 personas sí aparecen salones de 5/5 en la ampliación. En cada tarjeta va lo bueno, lo justo y lo que habría que confirmar antes de reservar.</p>
   <div class="grid" id="grid"></div>
 </section>
 
@@ -312,8 +313,22 @@ const houses=[
  {"rank":49,"verified":false,"quietOk":true,"name":"Casa Abuela Herminia","place":"Tudera de Sayago, Fariza, Zamora","prov":"Zamora","km":200,"mins":113,"wifiOk":false,"price8":960,"price9":1080,"tag":"Directa · capacidad 11","verdict":"Casa principal para 11 con cocina, comedor y salón en Sayago. Precio estimado por persona, tarifa de Navidad y wifi por confirmar.","salon":"Comedor y salón; mesa 9 por confirmar","rooms":"6 hab. · 2 baños propios + 2 comunes","town":"Tudera de Sayago, pueblo pequeño","wifi":"Wifi no consta","parking":"Por confirmar","noise":"Sin normas localizadas","cancel":"No consta; disponibilidad por confirmar","reviews":"4,5 en portales · 2 opiniones","link":"https://casaabuelaherminia.com","source":"Ver web propia","salonScore":3,"salonNote":"Visible justo; anuncia salón de cine arriba sin foto clara"},
  {"rank":50,"verified":false,"quietOk":true,"name":"La Piparra","place":"Berlanga de Duero, Soria","prov":"Soria","km":147,"mins":93,"wifiOk":true,"price8":1100,"price9":1100,"tag":"Directa · mesa para 12","verdict":"La que mejor encaja de las ocultas: mesa para 12, 6 dormitorios y pueblo con servicios. Total de 4 noches estimado 1.000-1.200 €, sin tarifa cerrada de Navidad.","salon":"Salón-comedor con mesa para 12 y chimenea","rooms":"6 dorm. · 3 baños · 12 plazas","town":"Berlanga de Duero, con servicios","wifi":"Wifi en ficha","parking":"Aparcamiento en ficha; 2 coches por confirmar","noise":"Sin prohibición localizada","cancel":"No consta; disponibilidad por confirmar","reviews":"4,8/5 en Google · 17 reseñas","link":"https://lapiparra.es/","source":"Ver web propia","salonScore":2,"salonNote":"Espacio excelente; sofás 5-6 y tele pequeña"},
  {"rank":51,"verified":false,"quietOk":true,"name":"Casa Cantogordo","place":"Navaluenga, Ávila","prov":"Ávila","km":144,"mins":101,"wifiOk":true,"price8":1100,"price9":1100,"tag":"Directa · calendario libre","verdict":"Su calendario propio marca libres el 26-29 con salida el 30. Precio de Navidad a consultar: estimado 1.100-1.160 € según tarifa que aplique.","salon":"Salón con chimenea; mesa 9 por confirmar","rooms":"5 dorm. · 10 camas + 2 supletorias · 2 baños","town":"Navaluenga, Valle del Alberche","wifi":"Wifi sí","parking":"Por confirmar","noise":"Respeto vecinal, sin prohibición estricta publicada","cancel":"No consta; calendario propio libre","reviews":"4,3/5 · 44 reseñas","link":"https://casacantogordo.es/","source":"Ver web propia","salonScore":2,"salonNote":"Sofás 6-7, mesa domina y tele no se ve"},
+ {"verified":true,"quietOk":true,"wifiOk":true,"name":"Rincón Pasiego","place":"Espinosa de los Monteros, Burgos","prov":"Burgos","km":230,"mins":140,"price7":798,"verdict":"Salón 5/5 para 7: sofá en L, tele de 42 pulgadas, chimenea, futbolín y 210 m². Precio verificado para 7; sin devolución ya.","salon":"Sofá en L para 7, tele 42\", chimenea y sala de juegos","rooms":"6 dorm. · 10 camas · 3 baños","town":"Espinosa de los Monteros, con servicios","wifi":"Wifi sí","parking":"Aparcamiento sí","noise":"Sin norma de silencio ni fiestas en ficha; casa aislada","cancel":"Sin devolución; anticipo 25 %, sin fianza","reviews":"5/5 · 38 opiniones","link":"https://www.escapadarural.com/casa-rural/burgos/rincon-pasiego?dateIn=26-12-2026&dateOut=30-12-2026&capacity=7","source":"Ver en EscapadaRural","salonScore":5,"salonNote":"Sofá en L para 7, tele 42\", chimenea, futbolín y mucho espacio","rank":52,"price8":798,"price9":798,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":true,"wifiOk":false,"name":"El Cielo de Béjar","place":"Béjar, Salamanca","prov":"Salamanca","km":190,"mins":125,"price7":980,"verdict":"Salón 5/5: sofá en L para 6-7, tele plana grande y estufa. Wifi no consta en ficha, a confirmar; sin devolución.","salon":"Sofá en L 6-7, tele grande, estufa","rooms":"5 dorm. · 6 camas · 2 baños","town":"Béjar, todos los servicios","wifi":"Wifi no consta; confirmar","parking":"En la casa","noise":"Sin norma publicada","cancel":"Sin devolución desde ahora","reviews":"Sin reseñas en EscapadaRural","link":"https://www.escapadarural.com/casa-rural/salamanca/el-cielo-de-bejar?dateIn=26-12-2026&dateOut=30-12-2026&capacity=7","source":"Ver en EscapadaRural","salonScore":5,"salonNote":"Sofá en L 6-7, tele plana grande, estufa y espacio amplísimo","rank":53,"price8":980,"price9":980,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":true,"wifiOk":true,"name":"Casa Obdulia","place":"Vilvestre, Salamanca","prov":"Salamanca","km":310,"mins":195,"price7":1020,"verdict":"Salón muy completo con dos sofás de 3, sillones, chimenea y segunda sala. Wifi confirmado y 10/10 en Booking.","salon":"Sofás 3+3 y 2 sillones, tele mediana, chimenea","rooms":"4 dorm. · 7 camas · 2 baños","town":"Vilvestre, pueblo pequeño","wifi":"Wifi sí","parking":"Cercano; 2 coches por confirmar","noise":"Sin norma publicada","cancel":"Parcial en tarifa de 1.020 €","reviews":"10/10 · 16 comentarios","link":"https://www.booking.com/hotel/es/casa-obdulia.es.html?checkin=2026-12-26&checkout=2026-12-30&group_adults=7&no_rooms=1","source":"Ver en Booking","salonScore":4,"salonNote":"Sofás para 8, tele mediana, chimenea y segunda sala","rank":54,"price8":1020,"price9":1020,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":true,"wifiOk":true,"name":"La Casa del Alcalde","place":"Ceguilla, Segovia","prov":"Segovia","km":55,"mins":50,"price7":1125,"verdict":"Cerca y salón enorme con sofá grande, estufa, tele plana y futbolín. Al límite de presupuesto y sin devoluciones.","salon":"Salón-comedor enorme, sofá grande, tele plana, futbolín","rooms":"3 dorm. · 8 camas · 2 baños","town":"Ceguilla; servicios hacia Pedraza","wifi":"Wifi sí","parking":"Aparcamiento sí","noise":"Sin prohibición localizada","cancel":"Sin devoluciones; sin anticipo ni fianza según ficha","reviews":"10/10 · 2 opiniones","link":"https://www.tuscasasrurales.com/la-casa-del-alcalde-f25471.htm","source":"Ver en TusCasasRurales","salonScore":4,"salonNote":"Salón enorme, sofá grande, tele plana, estufa y futbolín","rank":55,"price8":1125,"price9":1125,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":false,"wifiOk":true,"name":"Casa Doña Jimena","place":"Ólvega, Soria","prov":"Soria","km":185,"mins":110,"price7":485,"verdict":"La más barata con salón grande: diáfano enorme y suelo libre para Wii. Sin chimenea y no se permiten fiestas.","salon":"Diáfano enorme, chaise-longue y mucho suelo","rooms":"3 dorm. · 6 camas · 3 baños","town":"Ólvega, todos los servicios","wifi":"Wifi sí","parking":"Aparcamiento sí","noise":"No se permiten fiestas","cancel":"Gratuita según ficha","reviews":"Sin reseñas visibles","link":"https://www.escapadarural.com/casa-rural/soria/casa-dona-jimena?dateIn=26-12-2026&dateOut=30-12-2026&capacity=7","source":"Ver en EscapadaRural","salonScore":4,"salonNote":"Chaise-longue, suelo enorme para Wii; tele no se ve, sin chimenea","rank":56,"price8":485,"price9":485,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":true,"wifiOk":true,"name":"La Morera de Agustina","place":"Villanueva de Carazo, Burgos","prov":"Burgos","km":110,"mins":80,"price7":1064,"verdict":"Salón de doble altura con estufa, tele plana y mesa enorme. No reembolsable, salida muy temprana y sin reseñas.","salon":"Doble altura, sofá 3 y sillones, tele plana, estufa","rooms":"4 dorm. · 6 camas · 2 baños","town":"Salas de los Infantes a 5,1 km","wifi":"Wifi sí","parking":"Gratuito","noise":"Sin norma en ficha","cancel":"No reembolsable; salida hasta 7:30","reviews":"Sin reseñas","link":"https://www.casasrurales.net/d/70807936?checkin=2026-12-26&checkout=2026-12-30&adults=7","source":"Ver en CasasRurales.net","salonScore":4,"salonNote":"Doble altura, sofá y sillones, tele plana y estufa","rank":57,"price8":1064,"price9":1064,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":true,"wifiOk":true,"name":"Los Bolicos","place":"San Martín de Moreda, León","prov":"León","km":300,"mins":190,"price7":800,"verdict":"Gran salón abierto con chimenea y espacio excelente para Wii a buen precio. Tele no clara en fotos.","salon":"Abierto con chimenea, sofá 3 y sillones","rooms":"4 dorm. · 11 camas · 2-3 baños","town":"Servicios en Vega de Espinareda","wifi":"Internet sí","parking":"Zona de aparcamiento","noise":"Sin norma publicada","cancel":"Sin devolución desde ahora","reviews":"5 estrellas · 16 opiniones","link":"https://www.escapadarural.com/casa-rural/leon/casa-los-bolicos?dateIn=26-12-2026&dateOut=30-12-2026&capacity=7","source":"Ver en EscapadaRural","salonScore":4,"salonNote":"Gran espacio abierto y chimenea; tele no clara en fotos","rank":58,"price8":800,"price9":800,"tag":"Nueva · 7 personas"},
+ {"verified":false,"quietOk":true,"wifiOk":true,"name":"Casa Rural La Panera","place":"Castrojimeno, Segovia","prov":"Segovia","km":75,"mins":65,"price7":732,"verdict":"Dos sofás de 3 enfrentados y estufa, muy acogedor. Precio aprox. bajo petición, disponibilidad sin confirmar.","salon":"Sofás 3+3 enfrentados y estufa grande","rooms":"4 dorm. · camas no constan · 3 baños","town":"Pueblo muy pequeño","wifi":"Wifi sí","parking":"Gratuito","noise":"Sin norma localizada","cancel":"No reembolsable; precio aprox.","reviews":"Sin reseñas visibles","link":"https://www.casasrurales.net/d/70806442?checkin=2026-12-26&checkout=2026-12-30&adults=7","source":"Ver en CasasRurales.net","salonScore":4,"salonNote":"Sofás 3+3 y estufa; tele declarada sin tamaño visible","rank":59,"price8":732,"price9":732,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":true,"wifiOk":true,"name":"El Canchal","place":"Colio, Cillorigo de Liébana, Cantabria","prov":"Cantabria","km":285,"mins":180,"price7":948,"verdict":"Sofás para 8, 6 baños y cancelación gratuita hasta el 21 dic. Tele pequeña y alta, aparcamiento en calle.","salon":"Sofás 3+3 y 2 sillones, piedra, zona bar con estufa","rooms":"4 dorm. · 8 camas · 6 baños","town":"Potes a unos 10 min","wifi":"Wifi sí","parking":"En calle; 2 coches por confirmar","noise":"Sin silencio ni prohibición de fiestas","cancel":"Gratuita antes del 21 dic","reviews":"5,0/5 · 44 reseñas","link":"https://www.airbnb.es/rooms/613009446868985947?check_in=2026-12-26&check_out=2026-12-30&adults=7","source":"Ver en Airbnb","salonScore":4,"salonNote":"Sofás para 8 y espacio bueno; tele pequeña y alta","rank":60,"price8":948,"price9":948,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":true,"wifiOk":true,"name":"Primorías","place":"La Revilla, San Vicente de la Barquera, Cantabria","prov":"Cantabria","km":330,"mins":200,"price7":1086,"verdict":"Chaise grande, chimenea de piedra y mucho espacio. Tele no clara en fotos, no reembolsable y sin reseñas.","salon":"Chaise 5-6, chimenea y comedor integrado","rooms":"4 dorm. dobles · 4 camas dobles · 2 baños","town":"San Vicente de la Barquera cerca","wifi":"Wifi sí","parking":"Gratuito en instalaciones","noise":"Sin silencio ni fiestas en normas","cancel":"No reembolsable","reviews":"Sin reseñas","link":"https://www.casasrurales.net/d/70830449?checkin=2026-12-26&checkout=2026-12-30&adults=7","source":"Ver en CasasRurales.net","salonScore":4,"salonNote":"Chaise 5-6, chimenea y mucho suelo; tele no clara","rank":61,"price8":1086,"price9":1086,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":true,"wifiOk":true,"name":"Casa rural en Villanueva de Ávila","place":"Villanueva de Ávila, Ávila","prov":"Ávila","km":165,"mins":115,"price7":909,"verdict":"Sofá en L para 6-7, chimenea y tele de unas 40 pulgadas. Cancelación gratuita hasta el 21 dic.","salon":"Sofá en L 6-7, chimenea, tele ~40\"","rooms":"4 dorm. · 8 camas individuales · 2 baños","town":"Villanueva de Ávila","wifi":"Wifi sí","parking":"Aparcamiento sí","noise":"Sin prohibición localizada","cancel":"Gratuita antes del 21 dic","reviews":"4,69/5 · 62 reseñas","link":"https://www.airbnb.es/rooms/20839963?adults=7&check_in=2026-12-26&check_out=2026-12-30","source":"Ver en Airbnb","salonScore":4,"salonNote":"Sofá en L 6-7, tele ~40\" sobre chimenea, espacio justo","rank":62,"price8":909,"price9":909,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":false,"wifiOk":true,"name":"Casa en Veguellina de Órbigo","place":"Veguellina de Órbigo, León","prov":"León","km":205,"mins":125,"price7":875,"verdict":"Salón amplio con sofás para 6 y buen espacio. Silencio 00:00-07:00 y no fiestas en normas Airbnb.","salon":"Sofás 3+2 y sillón, tele pequeña al fondo","rooms":"4 dorm. · 9 camas · 2 baños","town":"Veguellina, con servicios","wifi":"Wifi sí","parking":"Gratuito en instalaciones","noise":"Silencio 00:00-07:00; no fiestas","cancel":"Parcial antes del 19 dic","reviews":"5,0/5 · 7 reseñas","link":"https://www.airbnb.es/rooms/1661501453171287839?adults=7&check_in=2026-12-26&check_out=2026-12-30","source":"Ver en Airbnb","salonScore":4,"salonNote":"Sofás para 6 y buen espacio; tele pequeña, sin chimenea","rank":63,"price8":875,"price9":875,"tag":"Nueva · 7 personas"},
+ {"verified":true,"quietOk":true,"wifiOk":true,"name":"El Torreón I","place":"Caleruega, Burgos","prov":"Burgos","km":100,"mins":75,"price7":875,"verdict":"Chimenea, tele plana y 4 baños, cancelación gratuita hasta el 21 dic. Sofás cómodos para 5, resto sillas.","salon":"Sofá 3 y 2 sillones, tele plana, chimenea","rooms":"4 dorm. · 8 camas · 4 baños","town":"Caleruega; Aranda de Duero de referencia","wifi":"Wifi sí","parking":"Aparcamiento sí","noise":"Sin norma de ruido ni fiestas","cancel":"Gratuita antes del 21 dic","reviews":"Sin reseñas del anuncio","link":"https://www.airbnb.es/rooms/1585044878823253498?adults=7&check_in=2026-12-26&check_out=2026-12-30","source":"Ver en Airbnb","salonScore":3,"salonNote":"Sofás para 5, tele plana y chimenea; Wii apartando mesa","rank":64,"price8":875,"price9":875,"tag":"Nueva · 7 personas"},
 ];
-let people=9;
+let people=7;
+const priceFor=h=>people===7?(h.price7||h.price8):people===8?h.price8:h.price9;
 const eur=n=>n.toLocaleString("es-ES")+" €";
 const drive=h=>h.km+" km · "+(h.mins<60?h.mins+" min":Math.floor(h.mins/60)+" h "+String(h.mins%60).padStart(2,"0"))+" en coche";
 const grid=document.getElementById("grid"), tbody=document.getElementById("tbody"), count=document.getElementById("count");
@@ -321,7 +336,7 @@ function baths(h){const m=h.rooms.match(/(\d+)\s*baños/);return m?+m[1]:0}
 function visible(){
   const q=document.getElementById("q").value.trim().toLowerCase();
   let list=houses.filter(h=>{
-    const total=people===8?h.price8:h.price9;
+    const total=priceFor(h);
     return (!document.getElementById("onlyVerified").checked||h.verified)&&
     (!document.getElementById("onlyQuietOk").checked||h.quietOk)&&
     (!document.getElementById("onlyFav").checked||h.fav)&&
@@ -334,12 +349,12 @@ function visible(){
     (!q||(h.name+" "+h.place+" "+h.prov).toLowerCase().includes(q));
   });
   const s=document.getElementById("sort").value;
-  if(s==="priceAsc")list.sort((a,b)=>(people===8?a.price8:a.price9)-(people===8?b.price8:b.price9));
-  else if(s==="priceDesc")list.sort((a,b)=>(people===8?b.price8:b.price9)-(people===8?a.price8:a.price9));
+  if(s==="priceAsc")list.sort((a,b)=>priceFor(a)-priceFor(b));
+  else if(s==="priceDesc")list.sort((a,b)=>priceFor(b)-priceFor(a));
   else if(s==="baths")list.sort((a,b)=>baths(b)-baths(a)||a.rank-b.rank);
   else if(s==="driveAsc")list.sort((a,b)=>a.mins-b.mins||a.rank-b.rank);
   else if(s==="salonDesc")list.sort((a,b)=>b.salonScore-a.salonScore||a.rank-b.rank);
-  else if(s==="ppAsc")list.sort((a,b)=>((people===8?a.price8:a.price9)/people)-((people===8?b.price8:b.price9)/people));
+  else if(s==="ppAsc")list.sort((a,b)=>(priceFor(a)/people)-(priceFor(b)/people));
   else list.sort((a,b)=>a.rank-b.rank);
   return list;
 }
@@ -347,7 +362,7 @@ function render(){
   const list=visible();
   count.textContent=list.length+" casas · precio por persona si sois "+people;
   grid.innerHTML=list.map(h=>{
-    const total=people===8?h.price8:h.price9;
+    const total=priceFor(h);
     return `<article class="card${h.fav?" fav":""}">
       <div class="badges">
         <span class="badge ${h.fav?"fav":"new"}">${h.fav?"Favorita":"Nueva"}</span>
@@ -376,7 +391,7 @@ function render(){
     </article>`;
   }).join("")||'<p>No queda ninguna casa con esos filtros.</p>';
   tbody.innerHTML=list.map(h=>{
-    const total=people===8?h.price8:h.price9;
+    const total=priceFor(h);
     return `<tr><td><b>${h.name}</b><br>${h.place}</td><td>${drive(h)}</td><td>${eur(total)}${h.verified?"":"<br><small>tarifa</small>"}</td><td>${eur(Math.round(total/people))}</td><td><b>${h.salonScore}/5</b> ${h.salonNote}</td><td>${h.rooms}</td><td>${h.town}</td><td>${h.noise}</td><td>${h.cancel}</td></tr>`;
   }).join("");
   document.querySelectorAll(".voteBtn").forEach(b=>b.addEventListener("click",()=>{
@@ -387,10 +402,12 @@ function render(){
 }
 function setPeople(n){
   people=n;
+  document.getElementById("p7").setAttribute("aria-pressed",n===7);
   document.getElementById("p8").setAttribute("aria-pressed",n===8);
   document.getElementById("p9").setAttribute("aria-pressed",n===9);
   render();
 }
+document.getElementById("p7").addEventListener("click",()=>setPeople(7));
 document.getElementById("p8").addEventListener("click",()=>setPeople(8));
 document.getElementById("p9").addEventListener("click",()=>setPeople(9));
 ["sort","salonFilter","onlyVerified","onlyQuietOk","onlyFav","onlyWifi","prov","maxDrive","maxPrice","minBaths"].forEach(id=>document.getElementById(id).addEventListener("change",render));
@@ -402,7 +419,7 @@ const voteSelect=document.getElementById("voteSelect");
 voteSelect.innerHTML=houses.map(h=>`<option value="${h.name}">${h.name} — ${h.place}</option>`).join("");
 function makeVote(){
   const h=houses.find(x=>x.name===voteSelect.value)||houses[0];
-  const total=people===8?h.price8:h.price9;
+  const total=priceFor(h);
   const msg=`Mi voto para la casa rural del 26 al 30 de diciembre: ${h.name} (${h.place}; desde Cuéllar ${drive(h)}), ${eur(total)} en total, ${eur(Math.round(total/people))} por persona si somos ${people}. ${h.verdict}\n${h.link}`;
   const box=document.getElementById("voteMsg");
   box.textContent=msg; box.style.display="block";
